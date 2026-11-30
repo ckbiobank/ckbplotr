@@ -1,0 +1,46 @@
+destination: docs
+
+development:
+  mode: auto
+
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#002147"
+    base_font: {google: {family: "Source Sans Pro", wght: [400, 600], ital: [0, 1]}}
+    code_font: {google: "Source Code Pro"}
+    font_scale: 1
+    border-radius: 0
+    line-height-base: 1.6
+    code-bg: "#ffffff"
+
+articles:
+- title: Introduction
+  navbar: ~
+  contents:
+  - ckbplotr
+- title: Complete plots
+  navbar: Complete plots
+  contents:
+  - shape_plots
+  - forest_plots
+  - volcano_plots
+  - customising_plots
+- title: Plotting
+  navbar: Plotting
+  contents:
+  - labelling_points
+  - ckb_style
+  - save_plots
+- title: Related packages
+  contents:
+  - ggplot2
+- title: Generated code
+  contents:
+  - web-only/generated_code
+
+
+url: https://ckbiobank.github.io/ckbplotr/
+
+figures:
+  dpi: 320

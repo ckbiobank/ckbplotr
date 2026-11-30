@@ -1,0 +1,50 @@
+Package: ckbplotr
+Title: Create Plots
+Description: Create publication-quality plots for epidemiology.
+Version: 0.13.0
+Authors@R: c(
+    person(given = "Neil",
+           family = "Wright",
+           role = c("aut", "cre"),
+           email = "neil.wright@ndph.ox.ac.uk"),
+    person(given = "China Kadoorie Biobank Collaborative Group",
+           role = c("aut")),
+    person(given = "University of Oxford",
+           role = c("cph")))
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    ggplot2 (>= 3.4.0),
+    R (>= 4.3.0)
+Imports: 
+    dplyr,
+    tibble,
+    rlang,
+    purrr,
+    tidyr,
+    utils,
+    stringi,
+    grid,
+    gridExtra,
+    marquee,
+    ragg,
+    ggh4x,
+    legendry,
+    lifecycle,
+    glue,
+    cli
+Roxygen: list(markdown = TRUE)
+Suggests:
+    gridtext (>= 0.1.5),
+    ggtext,
+    ggrepel,
+    patchwork,
+    rmarkdown,
+    knitr,
+    testthat
+VignetteBuilder: knitr
+URL: https://ckbiobank.github.io/ckbplotr/, https://doi.org/10.5281/zenodo.6382217
+BugReports: https://github.com/ckbiobank/ckbplotr/issues
+License: GPL (>= 3)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
