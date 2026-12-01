@@ -1,3 +1,7 @@
+# ckbplotr 0.13.1
+
+* Fixed dependencies.
+
 # ckbplotr 0.13.0
 
 * New volcano_plot() function to create volcano plots.
