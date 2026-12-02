@@ -1,0 +1,18 @@
+pandoc: '3.10'
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  ckb_style: ckb_style.html
+  ckbplotr: ckbplotr.html
+  customising_plots: customising_plots.html
+  forest_plots: forest_plots.html
+  web-only/generated_code: web-only/generated_code.html
+  ggplot2: ggplot2.html
+  labelling_points: labelling_points.html
+  save_plots: save_plots.html
+  shape_plots: shape_plots.html
+  volcano_plots: volcano_plots.html
+last_built: 2026-12-02T15:55Z
+urls:
+  reference: https://ckbiobank.github.io/ckbplotr/reference
+  article: https://ckbiobank.github.io/ckbplotr/articles
